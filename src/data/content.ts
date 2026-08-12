@@ -63,7 +63,7 @@ export const projects: Project[] = [
       "Role-based authentication and routing across 5 user types",
       "Real-time appointment booking and status sync (Patient ↔ Doctor ↔ Receptionist)",
       "Push notifications for appointment updates via FCM",
-      "TODO: add pharmacist/admin features if included in final scope",
+      "Add pharmacist/admin features if included in final scope",
     ],
     technicalChallenges:
       "Designing a Firestore data model that supported real-time updates across 3+ roles without excessive read costs.",
